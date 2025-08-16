@@ -1,0 +1,36 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1980,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,61.7
+1993,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,83.1
+1997,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,80.7
+1999,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,78.5
+2001,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,79.4
+2005,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,83.9
+2010,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,87.3
+2012,A,0,2021,"Accessed June 5, 2025. Based on data from ENSOMD. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,450,None,None,PT,2025-08-11T00:00:00,2012,87.7
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y_GE15,PT,2025-03-15T00:00:00,2010,67.1
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y_GE15,PT,2025-03-15T00:00:00,2010,70.93
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y_GE15,PT,2025-03-15T00:00:00,2010,78.03
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y_GE25,PT,2025-03-15T00:00:00,2010,64.99
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y_GE25,PT,2025-03-15T00:00:00,2010,69.08
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y_GE25,PT,2025-03-15T00:00:00,2010,76.68
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y15T24,PT,2025-03-15T00:00:00,2010,72.11
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y15T24,PT,2025-03-15T00:00:00,2010,75.32
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,None,Y15T24,PT,2025-03-15T00:00:00,2010,81.24
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y_GE15,PT,2025-03-15T00:00:00,2010,68.47
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y_GE15,PT,2025-03-15T00:00:00,2010,72.05
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y_GE15,PT,2025-03-15T00:00:00,2010,79.0
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y_GE25,PT,2025-03-15T00:00:00,2010,66.85
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y_GE25,PT,2025-03-15T00:00:00,2010,70.66
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y_GE25,PT,2025-03-15T00:00:00,2010,78.05
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y15T24,PT,2025-03-15T00:00:00,2010,72.17
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y15T24,PT,2025-03-15T00:00:00,2010,75.27
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,F,Y15T24,PT,2025-03-15T00:00:00,2010,81.23
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y_GE15,PT,2025-03-15T00:00:00,2010,65.8
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y_GE15,PT,2025-03-15T00:00:00,2010,69.9
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y_GE15,PT,2025-03-15T00:00:00,2010,77.13
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y_GE25,PT,2025-03-15T00:00:00,2010,63.25
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y_GE25,PT,2025-03-15T00:00:00,2010,67.63
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y_GE25,PT,2025-03-15T00:00:00,2010,75.42
+2001,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y15T24,PT,2025-03-15T00:00:00,2010,72.05
+2005,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y15T24,PT,2025-03-15T00:00:00,2010,75.37
+2010,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,450,M,Y15T24,PT,2025-03-15T00:00:00,2010,81.24

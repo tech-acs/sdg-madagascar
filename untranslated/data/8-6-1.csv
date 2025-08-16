@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET,450,None,Y15T24,PT,2025-03-15T00:00:00,2022,3.79
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET,450,None,Y15T24,PT,2025-03-15T00:00:00,2022,24.49
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET,450,F,Y15T24,PT,2025-03-15T00:00:00,2022,4.27
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET,450,F,Y15T24,PT,2025-03-15T00:00:00,2022,30.1
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET,450,M,Y15T24,PT,2025-03-15T00:00:00,2022,3.31
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET,450,M,Y15T24,PT,2025-03-15T00:00:00,2022,18.66
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET_19ICLS,450,None,Y15T24,PT,2025-03-15T00:00:00,2022,43.47
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET_19ICLS,450,F,Y15T24,PT,2025-03-15T00:00:00,2022,49.52
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,HS - Periodic Household Survey,SL_TLF_NEET_19ICLS,450,M,Y15T24,PT,2025-03-15T00:00:00,2022,37.19

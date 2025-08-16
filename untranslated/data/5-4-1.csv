@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2001,A,0,Calculated by UNSD based on available country data from the Module on the use of time to apply ICATUS.,SL_DOM_TSPD,450,F,Y6T65,R,PT,2025-03-13T00:00:00,2001,14.58333
+2001,A,0,Calculated by UNSD based on available country data from the Module on the use of time to apply ICATUS.,SL_DOM_TSPD,450,F,Y6T65,U,PT,2025-03-13T00:00:00,2001,15.625
+2001,A,0,Calculated by UNSD based on available country data from the Module on the use of time to apply ICATUS.,SL_DOM_TSPD,450,M,Y6T65,R,PT,2025-03-13T00:00:00,2001,2.77778
+2001,A,0,Calculated by UNSD based on available country data from the Module on the use of time to apply ICATUS.,SL_DOM_TSPD,450,M,Y6T65,U,PT,2025-03-13T00:00:00,2001,3.81944

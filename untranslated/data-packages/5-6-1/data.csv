@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2009,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFM,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,73.6
+2021,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFM,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,72.0
+2009,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2024.",SH_FPL_INFMCU,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,92.6
+2021,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2024.",SH_FPL_INFMCU,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,92.9
+2009,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2024.",SH_FPL_INFMRH,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,90.2
+2021,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2024.",SH_FPL_INFMRH,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,86.9
+2009,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2024.",SH_FPL_INFMSR,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,87.9
+2021,A,0,"Based on women aged 15-49 years married or in union, regardless of whether they are using any contraceptives.","DHS 2021. UNFPA Global Database, 2024.",SH_FPL_INFMSR,450,F,Y15T49,PT,2025-03-10T00:00:00,2021,88.3

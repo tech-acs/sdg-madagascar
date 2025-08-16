@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2001,A,0,"Source: EPM 2010, ENSOMD 2012 and World Bank Poverty Assessment 2016. Poverty line is absolute.","Poverty and Inequality Platform, World Bank",SI_POV_NAHC,450,PT,2025-08-11T00:00:00,2012,70.8
+2005,A,0,"Source: EPM 2010, ENSOMD 2012 and World Bank Poverty Assessment 2016. Poverty line is absolute.","Poverty and Inequality Platform, World Bank",SI_POV_NAHC,450,PT,2025-08-11T00:00:00,2012,73.2
+2010,A,0,"Source: EPM 2010, ENSOMD 2012 and World Bank Poverty Assessment 2016. Poverty line is absolute.","Poverty and Inequality Platform, World Bank",SI_POV_NAHC,450,PT,2025-08-11T00:00:00,2012,71.7
+2012,A,0,"Source: EPM 2010, ENSOMD 2012 and World Bank Poverty Assessment 2016. Poverty line is absolute.","Poverty and Inequality Platform, World Bank",SI_POV_NAHC,450,PT,2025-08-11T00:00:00,2012,70.7
